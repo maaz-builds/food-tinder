@@ -1,0 +1,60 @@
+package com.example.foodtinder.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Purple80 = Color(0xFFD0BCFF)
+val PurpleGrey80 = Color(0xFFCCC2DC)
+val Pink80 = Color(0xFFEFB8C8)
+
+val Purple40 = Color(0xFF6650a4)
+val PurpleGrey40 = Color(0xFF625b71)
+val Pink40 = Color(0xFF7D5260)
+
+// Flavour palettes (card UI)
+val SpicyCard = Color(0xFFFFF0F0)
+val SpicyHeader = Color(0xFFC62828)
+val SpicyAccent = Color(0xFFD32F2F)
+val SpicyPill = Color(0xFFFFCDD2)
+val SpicyPillText = Color(0xFFB71C1C)
+val SpicyBorder = Color(0xFFEF9A9A)
+val SpicyText = Color(0xFF5D4037)
+
+val MildCard = Color(0xFFFFF8E1)
+val MildHeader = Color(0xFFF57F17)
+val MildAccent = Color(0xFFFFA000)
+val MildPill = Color(0xFFFFECB3)
+val MildPillText = Color(0xFFE65100)
+val MildBorder = Color(0xFFFFE082)
+val MildText = Color(0xFF5D4037)
+
+val HealthyCard = Color(0xFFF1F8E9)
+val HealthyHeader = Color(0xFF33691E)
+val HealthyAccent = Color(0xFF558B2F)
+val HealthyPill = Color(0xFFDCEDC8)
+val HealthyPillText = Color(0xFF1B5E20)
+val HealthyBorder = Color(0xFFAED581)
+val HealthyText = Color(0xFF455A64)
+
+val CoolCard = Color(0xFFE3F2FD)
+val CoolHeader = Color(0xFF0D47A1)
+val CoolAccent = Color(0xFF1565C0)
+val CoolPill = Color(0xFFBBDEFB)
+val CoolPillText = Color(0xFF0D47A1)
+val CoolBorder = Color(0xFF90CAF9)
+val CoolText = Color(0xFF37474F)
+
+val SweetCard = Color(0xFFFCE4EC)
+val SweetHeader = Color(0xFFAD1457)
+val SweetAccent = Color(0xFFC2185B)
+val SweetPill = Color(0xFFF8BBD0)
+val SweetPillText = Color(0xFF880E4F)
+val SweetBorder = Color(0xFFF48FB1)
+val SweetText = Color(0xFF5D4037)
+
+val HotCard = Color(0xFFFFF3E0)
+val HotHeader = Color(0xFFE65100)
+val HotAccent = Color(0xFFEF6C00)
+val HotPill = Color(0xFFFFE0B2)
+val HotPillText = Color(0xFFBF360C)
+val HotBorder = Color(0xFFFFB74D)
+val HotText = Color(0xFF5D4037)
